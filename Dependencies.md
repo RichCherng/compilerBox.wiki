@@ -1,4 +1,4 @@
-- Formidable
+- Formidable: A Node.js module for parsing form data, especially file uploads.
   - Github: https://github.com/felixge/node-formidable
   - npm: https://www.npmjs.com/package/formidable
 - Express
